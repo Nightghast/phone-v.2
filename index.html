@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Toon Phone</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&family=Nunito:wght@400;600;800&display=swap" rel="stylesheet">
+    <link href="styles.css" rel="stylesheet" />
+</head>
+<body>
+
+    <main>
+        <div class="phone" id="phone">
+
+            <!-- Decorative cartoon top bar -->
+            <div class="notch">
+                <span class="notch-eye"></span>
+                <span class="notch-eye"></span>
+            </div>
+
+            <div class="screen" id="screen">
+
+                <!-- HOME -->
+                <section class="app-screen home active" data-screen="home">
+                    <div class="home-clock">
+                        <h2 id="currentTime">00:00:00</h2>
+                        <h6 id="currentDate">0000-00-00</h6>
+                    </div>
+                </section>
+
+                <!-- APP GRID -->
+                <section class="app-screen icons" data-screen="icons">
+                    <div class="icon-grid">
+                        <button class="app-icon" data-target="contacts" style="--tile:var(--teal)">
+                            <span class="app-icon-glyph">👥</span><span class="app-icon-label">Contacts</span>
+                        </button>
+                        <button class="app-icon" data-target="messages" style="--tile:var(--purple)">
+                            <span class="app-icon-glyph">💬</span><span class="app-icon-label">Messages</span>
+                        </button>
+                        <button class="app-icon" data-target="camera" style="--tile:var(--coral)">
+                            <span class="app-icon-glyph">📸</span><span class="app-icon-label">Camera</span>
+                        </button>
+                        <button class="app-icon" data-target="spotify" style="--tile:var(--green)">
+                            <span class="app-icon-glyph">🎵</span><span class="app-icon-label">Spotifly</span>
+                        </button>
+                        <button class="app-icon" data-target="gallery" style="--tile:var(--yellow)">
+                            <span class="app-icon-glyph">🖼️</span><span class="app-icon-label">Gallery</span>
+                        </button>
+                        <button class="app-icon" data-target="notepad" style="--tile:var(--coral)">
+                            <span class="app-icon-glyph">📝</span><span class="app-icon-label">Notepad</span>
+                        </button>
+                        <button class="app-icon" data-target="youtube" style="--tile:var(--purple)">
+                            <span class="app-icon-glyph">▶️</span><span class="app-icon-label">MeTube</span>
+                        </button>
+                        <button class="app-icon" data-target="google" style="--tile:var(--teal)">
+                            <span class="app-icon-glyph">🌐</span><span class="app-icon-label">Goggle</span>
+                        </button>
+                        <button class="app-icon" data-target="flappy" style="--tile:var(--yellow)">
+                            <span class="app-icon-glyph">🐦</span><span class="app-icon-label">Brave Bird</span>
+                        </button>
+                    </div>
+                </section>
+
+                <!-- CONTACTS -->
+                <section class="app-screen contacts" data-screen="contacts">
+                    <h2 class="screen-title">Contacts</h2>
+                    <div class="contacts-toolbar">
+                        <button id="addContacts" class="pill-btn" title="Add contact">+</button>
+                        <button id="removeContacts" class="pill-btn" title="Remove contact">-</button>
+                    </div>
+                    <div class="con-div"></div>
+                    <div id="addSomeone" class="add-someone">
+                        <input type="text" id="newContact" placeholder="Enter name">
+                        <div class="add-someone-actions">
+                            <button id="cancelContact" class="btn btn-ghost">Cancel</button>
+                            <button id="saveContact" class="btn btn-primary">Save</button>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- MESSAGES -->
+                <section class="app-screen messages" data-screen="messages">
+                    <h2 class="screen-title">Messages</h2>
+                    <div class="mesDiv">
+                        <div class="message-card">
+                            <h3>SHAH</h3>
+                            <p>Appointment at 16:45 on Tuesday 14th May 2024</p>
+                        </div>
+                        <div class="message-card">
+                            <h3>Home Gooools</h3>
+                            <p>Babs pagtuon</p>
+                        </div>
+                        <div class="message-card">
+                            <h3>Three</h3>
+                            <p>Hi there, your bill's now ready for account #3213</p>
+                        </div>
+                        <div class="message-card">
+                            <h3>SHAH</h3>
+                            <p>Appointment at 16:45 on Tuesday 14th May 2024</p>
+                        </div>
+                        <div class="message-card">
+                            <h3>SHAH</h3>
+                            <p>Appointment at 16:45 on Tuesday 14th May 2024</p>
+                        </div>
+                        <div class="message-card">
+                            <h3>SHAH</h3>
+                            <p>Appointment at 16:45 on Tuesday 14th May 2024</p>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- CAMERA -->
+                <section class="app-screen camera" data-screen="camera">
+                    <h2 class="screen-title">Camera</h2>
+                    <p>Upload a picture here!</p>
+                    <img class="camera-preview" src="https://i.gifer.com/5Xyr.gif" alt="camera">
+                    <input type="file" id="fileInput" accept="image/*">
+                </section>
+
+                <!-- SPOTIFY -->
+                <section class="app-screen spotify" data-screen="spotify">
+                    <h2 class="screen-title">Spotifly</h2>
+                    <h4 class="screen-subtitle">plis no report for copyright</h4>
+                    <div class="songDiv" id="songDiv">
+                        <div class="song" id="song1" data-src="sounds/CLOSER.mp3">
+                            <h3>Chainsmoker - Closer</h3>
+                            <button class="play-btn">Play</button>
+                        </div>
+                        <div class="song" id="song2" data-src="sounds/DESPACITO.mp3">
+                            <h3>J. Bieber - Despacito</h3>
+                            <button class="play-btn">Play</button>
+                        </div>
+                        <div class="song" id="song3" data-src="sounds/ILYSB.mp3">
+                            <h3>LANY - ILYSB</h3>
+                            <button class="play-btn">Play</button>
+                        </div>
+                        <div class="song" id="song4" data-src="sounds/SUMMER.mp3">
+                            <h3>Keshi - Summer</h3>
+                            <button class="play-btn">Play</button>
+                        </div>
+                        <div class="song" id="song5" data-src="sounds/TREASURE.mp3">
+                            <h3>B. Mars - Treasure</h3>
+                            <button class="play-btn">Play</button>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- GALLERY -->
+                <section class="app-screen gallery" data-screen="gallery">
+                    <h2 class="screen-title">Gallery</h2>
+                    <div id="galleryDiv">
+                        <img src="https://mylivewallpapers.com/wp-content/uploads/Games/thumb-Dva-Pixel-Art.jpg" alt="">
+                        <img src="https://steamuserimages-a.akamaihd.net/ugc/1616185636256051956/308DAF5DF8E90A02469F03536FAC9197804E0BAB/?imw=200&imh=200&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=true" alt="">
+                        <img src="https://steamuserimages-a.akamaihd.net/ugc/772866553388001491/27F65B8062D8D9F36EDE8E0F1E5DBD1FA0A8F7F6/?imw=200&imh=200&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=true" alt="">
+                        <img src="https://i.pinimg.com/originals/4e/f9/b6/4ef9b6d7a4633c234712e1a243cb2f90.gif" alt="">
+                        <img src="https://preview.redd.it/castelia-city-animated-wallpaper-next-week-v0-voaerqvoel7b1.png?width=640&crop=smart&auto=webp&s=927cfe7fa01a1e8e4a9f5b1fa3448828558449b2" alt="">
+                        <img src="https://media.tenor.com/ecEIpmVKULAAAAAM/seulisasoo-dahyun.gif" alt="">
+                        <img src="https://play-lh.googleusercontent.com/-Z1ZjFTyZzk8Rztbbva-cqmTSG22gHdRE69FKJdUlleMVnCsjFl2I32fLLrajPmmXNb9" alt="">
+                        <img src="https://pbs.twimg.com/ext_tw_video_thumb/1585663205321412609/pu/img/ulq_2_PRvMf5EZc1.jpg" alt="">
+                        <img src="https://assets-global.website-files.com/624ac40503a527cf47af4192/65293d4f22d5a2b098f6ed52_pixelart-sdxl-icon.jpg" alt="">
+                    </div>
+                </section>
+
+                <!-- NOTEPAD -->
+                <section class="app-screen notepad" data-screen="notepad">
+                    <h2 class="screen-title">Notepad</h2>
+                    <div id="write">
+                        <textarea id="writeTextarea" rows="4" cols="40" placeholder="Write something..."></textarea>
+                        <button id="createNotes" class="btn btn-primary">Create Note</button>
+                    </div>
+                    <div id="saveWrite"></div>
+                </section>
+
+                <!-- YOUTUBE -->
+                <section class="app-screen youtube" data-screen="youtube">
+                    <h2 class="screen-title yt-title">MeTube</h2>
+                    <div class="search-row">
+                        <input type="text" class="query" id="youtubeQuery" placeholder="Search videos...">
+                        <button class="btn btn-primary" id="searchButtonYT">Search</button>
+                    </div>
+                </section>
+
+                <!-- GOOGLE -->
+                <section class="app-screen google" data-screen="google">
+                    <h2 class="screen-title g-title">Goggle</h2>
+                    <div class="search-row">
+                        <input type="text" class="query" id="googleQuery" placeholder="Search the web...">
+                        <button class="btn btn-primary" id="searchButton">Search</button>
+                    </div>
+                </section>
+
+                <!-- FLAPPY -->
+                <section class="app-screen flappy" data-screen="flappy">
+                    <div class="game-container" id="gameContainer"></div>
+                </section>
+
+            </div>
+
+            <div class="home-bar">
+                <button id="homeButton" class="home-button" aria-label="Home"></button>
+            </div>
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
